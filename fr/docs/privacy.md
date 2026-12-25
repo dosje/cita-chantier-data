@@ -7,7 +7,7 @@ permalink: /fr/docs/privacy/
 **Chantiers LU** est une application indépendante, pas un service officiel.
 
 - Nous ne collectons aucune donnée. Pas de compte, pas de publicité, pas de suivi.
-- Vos lieux et trajets sont enregistrés sur votre iPhone et ne font pas partie de sa sauvegarde.
+- Vos lieux, trajets et recherches d’itinéraire récentes sont enregistrés sur votre iPhone et ne font pas partie de sa sauvegarde.
 - Votre position est affichée sur la carte et sert à ajouter un lieu, uniquement avec votre accord.
 - La recherche d'adresses, les itinéraires et les cartes viennent de Plans d'Apple. Apple reçoit ce qu'il faut pour
   répondre et applique sa propre politique de confidentialité.

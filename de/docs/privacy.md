@@ -7,7 +7,7 @@ permalink: /de/docs/privacy/
 **Chantiers LU** ist eine unabhängige App, kein offizieller Dienst.
 
 - Wir sammeln keine Daten. Kein Konto, keine Werbung, kein Tracking.
-- Deine Orte und Routen werden auf deinem iPhone gespeichert und sind nicht Teil seines Backups.
+- Deine Orte, Routen und letzten Routensuchen werden auf deinem iPhone gespeichert und sind nicht Teil seines Backups.
 - Dein Standort wird nur mit deiner Erlaubnis auf der Karte angezeigt und zum Speichern eines Orts verwendet.
 - Adresssuche, Routen und Karten kommen von Apple Karten. Apple erhält, was für die Antwort nötig ist, und wendet
   seine eigene Datenschutzrichtlinie an.
