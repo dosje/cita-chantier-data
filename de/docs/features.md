@@ -8,8 +8,10 @@ permalink: /de/docs/features/
 - **Für dich** zeigt deine Orte und Routen mit der Zahl ihrer Baustellen.
 - Tippe auf **Aktuell**, **3 Tage** oder **Geplant**, um die Liste einzugrenzen; noch einmal zeigt wieder alle.
 - Nach Straßenklasse filtern oder eine Straße oder einen Ort suchen.
-- **Route suchen**: die Baustellen zwischen zwei Adressen, ohne die Route zu speichern. Die letzten 10 Suchen bleiben auf deinem iPhone.
-- **Oben suchen**: Gib im Suchfeld der Liste oder der Karte eine Adresse oder einen Ort ein und sieh die Wege dorthin von deinem Standort.
+- **Eine Suche** in Liste und Karte: deine Orte und Routen, letzte Suchen und Adressvorschläge schon beim Tippen.
+  **Passende Baustellen anzeigen** grenzt Liste und Karte auf deine Eingabe ein.
+- **Route**: von deinem Standort oder einer Adresse zu einem Ziel, ohne sie zu speichern. Start und Ziel lassen sich
+  tauschen. Die letzten 10 Suchen bleiben auf deinem iPhone.
 - **Bis zu drei Wege** zur Auswahl, jeweils mit Zeit, Strecke und Baustellen.
 - **Zwischenstationen** zwischen Start und Ziel, für gesuchte und gespeicherte Routen. Mit Zwischenstationen gibt es einen Weg.
 - Zu jeder Baustelle: Lage, Zeitraum, Fahrspuren und Umleitung.

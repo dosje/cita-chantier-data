@@ -14,14 +14,14 @@ Die App ist in der Testphase und noch nicht im App Store. Sie braucht ein iPhone
 
 | Reiter | Zweck |
 |--------|-------|
-| [Baustellen](docs/features/#baustellen) | Aktuelle und geplante Baustellen, deine Orte und eine Routensuche |
+| [Baustellen](docs/features/#baustellen) | Aktuelle und geplante Baustellen, deine Orte und Routen zum Ziel |
 | [Karte](docs/features/#karte) | Alle Baustellen auf der Karte oder nur die eines Orts oder einer Route |
 | [Orte](docs/getting-started/) | Zuhause, Arbeit und Arbeitsweg speichern |
 | [Einstellungen](docs/features/#mitteilungen) | Mitteilungen, Export und Import |
 
 ## Highlights
 
-- **Routensuche** — Baustellen zwischen zwei Adressen ansehen, ohne die Route zu speichern
+- **Route** — Baustellen zwischen zwei Orten ansehen, ohne die Route zu speichern
 - **Deine Orte** — Zuhause, Arbeit und Arbeitsweg auf einen Blick
 - **Kein Konto nötig** — Orte, Routen und Suchen bleiben auf deinem iPhone
 - **Mitteilungen** — auf Wunsch morgens und abends

@@ -14,14 +14,14 @@ L’application est en test et pas encore sur l’App Store. Il faut un iPhone a
 
 | Onglet | Utilité |
 |--------|---------|
-| [Chantiers](docs/features/#chantiers) | Chantiers en cours et prévus, vos lieux et une recherche d’itinéraire |
+| [Chantiers](docs/features/#chantiers) | Chantiers en cours et prévus, vos lieux et des itinéraires |
 | [Carte](docs/features/#carte) | Tous les chantiers sur la carte, ou ceux d’un lieu ou d’un trajet |
 | [Lieux](docs/getting-started/) | Enregistrer domicile, travail et trajet |
 | [Réglages](docs/features/#notifications) | Notifications, export et import |
 
 ## Points forts
 
-- **Recherche d’itinéraire** — voyez les chantiers entre deux adresses sans enregistrer le trajet
+- **Itinéraire** — voyez les chantiers entre deux lieux sans enregistrer le trajet
 - **Vos lieux** — domicile, travail et trajet en un coup d’œil
 - **Sans compte** — lieux, trajets et recherches restent sur votre iPhone
 - **Notifications** — matin et soir, si vous le souhaitez

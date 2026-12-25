@@ -8,9 +8,10 @@ permalink: /docs/privacy/
 
 - We collect no data. There is no account, no advertising and no tracking.
 - Your places, routes and recent route searches are stored on your iPhone and are not part of its backup.
-- Your position is shown on the map and used to add a place, only after you allow it.
+- Your position is shown on the map and used to add a place or as the start of directions, only after you allow it.
 - Address search, routes and maps come from Apple Maps. Apple receives what is needed to answer and applies its own
-  privacy policy.
+  privacy policy. While you type in a search field, the text is sent to Apple, also before it is complete, to suggest
+  addresses.
 - The app downloads the roadworks from GitHub, which sees your IP address as with any web page. This site is hosted
   on GitHub Pages too.
 - Notifications are created on your iPhone.

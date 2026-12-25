@@ -14,14 +14,14 @@ The app is in testing and not yet in the App Store. It needs an iPhone with iOS 
 
 | Tab | Purpose |
 |-----|---------|
-| [Roadworks](docs/features/#roadworks) | Current and planned roadworks, your places and a route search |
+| [Roadworks](docs/features/#roadworks) | Current and planned roadworks, your places and directions |
 | [Map](docs/features/#map) | All roadworks on the map, or only those of one place or route |
 | [Places](docs/getting-started/) | Save home, work and your commute |
 | [Settings](docs/features/#notifications) | Notifications, export and import |
 
 ## Key highlights
 
-- **Route search** — see the roadworks between two addresses without saving the route
+- **Directions** — see the roadworks between two places without saving the route
 - **Your places** — home, work and your way to work at a glance
 - **No account needed** — places, routes and searches stay on your iPhone
 - **Notifications** — morning and evening, if you want
