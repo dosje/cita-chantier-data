@@ -1,0 +1,21 @@
+<style>
+  .docs-header .wrapper { padding-top: 12px; padding-bottom: 12px; }
+  .docs-header .site-title { float: none; display: block; line-height: 1.6; }
+  .docs-header nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+</style>
+<header class="site-header docs-header">
+  <div class="wrapper">
+    <a class="site-title" href="{{ '/' | relative_url }}">Chantiers LU</a>
+    <nav>
+{% if page.url contains '/de/' %}
+<a class="page-link" href="{{ '/de/' | relative_url }}">Start</a><a class="page-link" href="{{ '/de/docs/getting-started/' | relative_url }}">Erste Schritte</a><a class="page-link" href="{{ '/de/docs/features/' | relative_url }}">Funktionen</a><a class="page-link" href="{{ '/de/docs/faq/' | relative_url }}">FAQ</a><a class="page-link" href="{{ '/de/docs/privacy/' | relative_url }}">Datenschutz und Hilfe</a><a class="page-link" href="{{ '/de/docs/whats-new/' | relative_url }}">Neuigkeiten</a>
+{% elsif page.url contains '/fr/' %}
+<a class="page-link" href="{{ '/fr/' | relative_url }}">Accueil</a><a class="page-link" href="{{ '/fr/docs/getting-started/' | relative_url }}">Premiers pas</a><a class="page-link" href="{{ '/fr/docs/features/' | relative_url }}">Fonctions</a><a class="page-link" href="{{ '/fr/docs/faq/' | relative_url }}">FAQ</a><a class="page-link" href="{{ '/fr/docs/privacy/' | relative_url }}">Confidentialité et aide</a><a class="page-link" href="{{ '/fr/docs/whats-new/' | relative_url }}">Nouveautés</a>
+{% else %}
+<a class="page-link" href="{{ '/' | relative_url }}">Home</a><a class="page-link" href="{{ '/docs/getting-started/' | relative_url }}">Getting started</a><a class="page-link" href="{{ '/docs/features/' | relative_url }}">Features</a><a class="page-link" href="{{ '/docs/faq/' | relative_url }}">FAQ</a><a class="page-link" href="{{ '/docs/privacy/' | relative_url }}">Privacy and support</a><a class="page-link" href="{{ '/docs/whats-new/' | relative_url }}">What's new</a>
+{% endif %}
+      {% assign bare = page.url | replace_first: '/de/', '/' | replace_first: '/fr/', '/' %}
+      <span><a class="page-link" href="{{ bare | relative_url }}">EN</a> <a class="page-link" href="{{ bare | prepend: '/de' | relative_url }}">DE</a> <a class="page-link" href="{{ bare | prepend: '/fr' | relative_url }}">FR</a></span>
+    </nav>
+  </div>
+</header>

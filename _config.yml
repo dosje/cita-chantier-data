@@ -1,0 +1,12 @@
+title: Chantiers LU
+description: Roadworks in Luxembourg
+url: "https://dosje.github.io"
+baseurl: "/cita-chantier-data"
+theme: minima
+markdown: kramdown
+header_pages: []
+# The data files are for the app, not pages of this site.
+exclude:
+  - README.md
+  - chantiers.json
+  - status.json
