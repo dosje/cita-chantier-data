@@ -16,3 +16,6 @@ nécessitent une connexion.
 
 **Pourquoi n'y a-t-il pas de trafic sur la carte ?** L'application affiche la couche trafic de Plans d'Apple. Elle
 peut être vide si Apple n'a pas de données ou si la circulation est fluide.
+
+**Pourquoi n’ai-je pas été averti tout de suite ?** Sans **Alertes immédiates**, les notifications n’arrivent que matin
+et soir. Même avec elles, iOS décide quand l’application peut vérifier. Ce que vous avez déjà vu n’est pas annoncé.

@@ -15,3 +15,6 @@ connection.
 
 **Why is there no traffic on the map?** The app shows the traffic layer of Apple Maps. It can be empty where
 Apple has no data or traffic flows freely.
+
+**Why did I not get an alert at once?** Without **Instant alerts** they come only in the morning and evening. With
+it, iOS still decides when the app may check. Roadworks you have already seen in the app are not announced.

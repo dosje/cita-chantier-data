@@ -15,3 +15,6 @@ Verbindung.
 
 **Warum sehe ich keinen Verkehr auf der Karte?** Die App zeigt die Verkehrsebene von Apple Karten. Sie kann leer
 sein, wo Apple keine Daten hat oder der Verkehr frei fließt.
+
+**Warum kam keine Meldung sofort?** Ohne **Sofort-Benachrichtigungen** kommen Meldungen nur morgens und abends. Auch
+damit entscheidet iOS, wann die App nachsehen darf. Was du in der App schon gesehen hast, wird nicht gemeldet.

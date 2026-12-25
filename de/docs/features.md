@@ -9,6 +9,9 @@ permalink: /de/docs/features/
 - Tippe auf **Aktuell**, **3 Tage** oder **Geplant**, um die Liste einzugrenzen; noch einmal zeigt wieder alle.
 - Nach Straßenklasse filtern oder eine Straße oder einen Ort suchen.
 - **Route suchen**: die Baustellen zwischen zwei Adressen, ohne die Route zu speichern. Die letzten 10 Suchen bleiben auf deinem iPhone.
+- **Oben suchen**: Gib im Suchfeld der Liste oder der Karte eine Adresse oder einen Ort ein und sieh die Wege dorthin von deinem Standort.
+- **Bis zu drei Wege** zur Auswahl, jeweils mit Zeit, Strecke und Baustellen.
+- **Zwischenstationen** zwischen Start und Ziel, für gesuchte und gespeicherte Routen. Mit Zwischenstationen gibt es einen Weg.
 - Zu jeder Baustelle: Lage, Zeitraum, Fahrspuren und Umleitung.
 
 ## Karte
@@ -17,8 +20,9 @@ permalink: /de/docs/features/
 - Dein Standort, nur mit deiner Erlaubnis. Ein zweites Tippen auf die Standorttaste folgt auch deiner Richtung.
 
 ## Mitteilungen
-Morgens und abends über neue oder geänderte Baustellen bei deinen Orten und Routen. iOS entscheidet, wann die App
-im Hintergrund aktualisieren darf; eine Mitteilung kann also veraltet sein.
+- **Morgens und abends** über neue oder geänderte Baustellen bei deinen Orten und Routen.
+- **Sofort-Benachrichtigungen** (zuerst aus): sobald die App etwas Neues findet, nicht zwischen 22:00 und 06:00 Uhr.
+- Die App muss dafür im Hintergrund nachsehen, und iOS entscheidet wann. Eine Meldung kann also Stunden später kommen.
 
 ## Export und Import
 Unter **Einstellungen** kannst du Orte und Routen als Datei exportieren und wieder importieren. Die Datei enthält
