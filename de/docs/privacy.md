@@ -20,4 +20,4 @@ permalink: /de/docs/privacy/
 Daten: Administration des Ponts et Chaussées (cita.lu), CC0.
 
 ## Hilfe
-Fragen oder Probleme: [chantiers@read-preach.odoo.com](mailto:chantiers@read-preach.odoo.com). Wenn du uns schreibst, nutzen wir deine Adresse und Nachricht nur für die Antwort.
+Fragen oder Probleme: [support@chantiers.uk](mailto:support@chantiers.uk). Wenn du uns schreibst, nutzen wir deine Adresse und Nachricht nur für die Antwort.
