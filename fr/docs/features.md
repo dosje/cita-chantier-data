@@ -9,6 +9,7 @@ permalink: /fr/docs/features/
 - Touchez **En cours**, **3 jours** ou **À venir** pour réduire la liste ; touchez à nouveau pour tout voir.
 - Filtrez par classe de route ou cherchez une route ou une localité.
 - Pour chaque chantier : lieu, dates, voies et déviation.
+- **Chercher un itinéraire** : les chantiers entre deux adresses, sans enregistrer le trajet. Les 10 dernières recherches restent sur votre iPhone.
 
 ## Carte
 - Tous les chantiers, ou seulement ceux d'un lieu ou d'un trajet.

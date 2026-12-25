@@ -8,6 +8,7 @@ permalink: /docs/features/
 - **For you** shows your places and routes with their number of roadworks.
 - Tap **Current**, **3 days** or **Future** to narrow the list; tap again to see all.
 - Filter by road class or search for a road or town.
+- **Search a route**: the roadworks between two addresses, without saving the route. The last 10 searches are kept on your iPhone.
 - A roadwork shows its location, dates, lanes and detour.
 
 ## Map
