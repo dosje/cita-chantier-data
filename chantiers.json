@@ -985,135 +985,6 @@
    "detour": "",
    "display": {
     "de": {
-     "between": {
-      "from": "Bettendorf",
-      "to": "Eppeldorf"
-     },
-     "detour": [],
-     "direction": null,
-     "kind": "fest",
-     "lanes": [
-      {
-       "text": "Tempolimit",
-       "type": "speed",
-       "value": "50"
-      },
-      {
-       "text": "Fahrbahnverengung rechts",
-       "type": "narrowing",
-       "value": "20.0 m"
-      }
-     ],
-     "location": [],
-     "road": "CR357",
-     "translated": true,
-     "works": "Instandhaltung: Erdrutsch",
-     "works_category": "Instandhaltung"
-    },
-    "en": {
-     "between": {
-      "from": "Bettendorf",
-      "to": "Eppeldorf"
-     },
-     "detour": [],
-     "direction": null,
-     "kind": "fixed",
-     "lanes": [
-      {
-       "text": "Speed limit",
-       "type": "speed",
-       "value": "50"
-      },
-      {
-       "text": "Narrowing on the right",
-       "type": "narrowing",
-       "value": "20.0 m"
-      }
-     ],
-     "location": [],
-     "road": "CR357",
-     "translated": true,
-     "works": "Maintenance: Landslide",
-     "works_category": "Maintenance"
-    },
-    "fr": {
-     "between": {
-      "from": "Bettendorf",
-      "to": "Eppeldorf"
-     },
-     "detour": [],
-     "direction": null,
-     "kind": "fixe",
-     "lanes": [
-      {
-       "text": "Vitesse limitée",
-       "type": "speed",
-       "value": "50"
-      },
-      {
-       "text": "Rétrécissement à droite",
-       "type": "narrowing",
-       "value": "20.0 m"
-      }
-     ],
-     "location": [],
-     "road": "CR357",
-     "translated": false,
-     "works": "Entretien: Glissement de terrain",
-     "works_category": "Entretien"
-    }
-   },
-   "end_at": "2026-12-25T23:59",
-   "first_seen": "2026-10-18T12:33",
-   "geom": [
-    [
-     6.241416,
-     49.854584
-    ],
-    [
-     6.24142,
-     49.854574
-    ],
-    [
-     6.241414,
-     49.854551
-    ],
-    [
-     6.241392,
-     49.854523
-    ],
-    [
-     6.241353,
-     49.85449
-    ],
-    [
-     6.241281,
-     49.854435
-    ],
-    [
-     6.241281,
-     49.854435
-    ]
-   ],
-   "id": "78307",
-   "junction": null,
-   "kind": "fixe",
-   "lanes": "[Vitesse limitée à 50]\n[Rétrécissement à droite] 20.0 m",
-   "lat": 49.854523,
-   "location_text": "CR357\nentre Bettendorf\net Eppeldorf",
-   "lon": 6.241392,
-   "name": "CR357 - Hessemillen - Stabilisation du talus",
-   "road": "CR357",
-   "road_class": "CR",
-   "road_number": "CR357",
-   "start_at": "2024-12-02T00:00",
-   "works": "Entretien: Glissement de terrain"
-  },
-  {
-   "changed_at": "2026-10-18T12:33",
-   "detour": "",
-   "display": {
-    "de": {
      "between": null,
      "detour": [],
      "direction": null,
@@ -34560,7 +34431,7 @@
    "works": "Entretien: Voirie"
   }
  ],
- "data_changed_at": "2026-12-25T22:45",
+ "data_changed_at": "2026-12-26T05:45",
  "schema_version": 1,
  "source": {
   "license": "CC0",
