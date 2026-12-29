@@ -30663,6 +30663,418 @@
    "works": "Entretien: Glissement de terrain"
   },
   {
+   "changed_at": "2026-12-29T15:00",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": null,
+     "detour": [],
+     "direction": "Gasperich",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Linker Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      },
+      {
+       "text": "Rechter Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Anschlussstelle Hamm",
+      "Auffahrt Richtung Gasperich"
+     ],
+     "road": "A1",
+     "translated": true,
+     "works": "Instandhaltung: Straße",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": null,
+     "detour": [],
+     "direction": "Gasperich",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Left lane closed",
+       "type": "closed",
+       "value": null
+      },
+      {
+       "text": "Right lane closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Junction Hamm",
+      "Entry towards Gasperich"
+     ],
+     "road": "A1",
+     "translated": true,
+     "works": "Maintenance: Road",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": null,
+     "detour": [],
+     "direction": "Gasperich",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie rapide fermée",
+       "type": "closed",
+       "value": null
+      },
+      {
+       "text": "Voie lente fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Bretelle Hamm",
+      "Entrée vers Gasperich"
+     ],
+     "road": "A1",
+     "translated": false,
+     "works": "Entretien: Voirie",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2026-12-30T01:00",
+   "first_seen": "2026-12-28T17:00",
+   "geom": [
+    [
+     6.178178,
+     49.614799
+    ],
+    [
+     6.178179,
+     49.614773
+    ],
+    [
+     6.178183,
+     49.614749
+    ],
+    [
+     6.178185,
+     49.614737
+    ],
+    [
+     6.178195,
+     49.614709
+    ],
+    [
+     6.178227,
+     49.614636
+    ],
+    [
+     6.178269,
+     49.614563
+    ],
+    [
+     6.178297,
+     49.614517
+    ],
+    [
+     6.17831,
+     49.614493
+    ],
+    [
+     6.178339,
+     49.614439
+    ],
+    [
+     6.178351,
+     49.614414
+    ],
+    [
+     6.178366,
+     49.614376
+    ],
+    [
+     6.178373,
+     49.614355
+    ],
+    [
+     6.178376,
+     49.614341
+    ],
+    [
+     6.17838,
+     49.614325
+    ],
+    [
+     6.178381,
+     49.614312
+    ],
+    [
+     6.178384,
+     49.61429
+    ],
+    [
+     6.178384,
+     49.614274
+    ],
+    [
+     6.178384,
+     49.614263
+    ],
+    [
+     6.178382,
+     49.61425
+    ],
+    [
+     6.178371,
+     49.614203
+    ],
+    [
+     6.17836,
+     49.614167
+    ],
+    [
+     6.178337,
+     49.614124
+    ],
+    [
+     6.178278,
+     49.614001
+    ],
+    [
+     6.178274,
+     49.613992
+    ]
+   ],
+   "id": "88383",
+   "junction": {
+    "distance_km": 0.14,
+    "exit": "7",
+    "name": "Hamm"
+   },
+   "kind": "fixe",
+   "lanes": "Voie rapide [fermée]\nVoie lente [fermée]",
+   "lat": 49.614355,
+   "location_text": "A1 direction Gasperich\nBretelle Hamm\nentrée vers Gasperich\nentre bretelle Hamm: entrée vers Gasperich\net bretelle Hamm: entrée vers Gasperich",
+   "lon": 6.178373,
+   "name": "réfections locales",
+   "road": "A1 direction Gasperich",
+   "road_class": "A",
+   "road_number": "A1",
+   "start_at": "2026-12-29T23:00",
+   "works": "Entretien: Voirie"
+  },
+  {
+   "changed_at": "2026-12-29T15:00",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": null,
+     "detour": [],
+     "direction": "Gasperich",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Rechter Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Anschlussstelle Hamm: Auffahrt Richtung Gasperich"
+     ],
+     "road": "A1",
+     "translated": true,
+     "works": "Instandhaltung: Straße",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": null,
+     "detour": [],
+     "direction": "Gasperich",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Right lane closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Junction Hamm: entry towards Gasperich"
+     ],
+     "road": "A1",
+     "translated": true,
+     "works": "Maintenance: Road",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": null,
+     "detour": [],
+     "direction": "Gasperich",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie lente fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Bretelle Hamm: entrée vers Gasperich"
+     ],
+     "road": "A1",
+     "translated": false,
+     "works": "Entretien: Voirie",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2026-12-30T01:00",
+   "first_seen": "2026-12-28T17:00",
+   "geom": [
+    [
+     6.178729,
+     49.614877
+    ],
+    [
+     6.178725,
+     49.614866
+    ],
+    [
+     6.178712,
+     49.614827
+    ],
+    [
+     6.178698,
+     49.614788
+    ],
+    [
+     6.178685,
+     49.61475
+    ],
+    [
+     6.178671,
+     49.614711
+    ],
+    [
+     6.178656,
+     49.614673
+    ],
+    [
+     6.178642,
+     49.614635
+    ],
+    [
+     6.178627,
+     49.614597
+    ],
+    [
+     6.178612,
+     49.614559
+    ],
+    [
+     6.178597,
+     49.614521
+    ],
+    [
+     6.178583,
+     49.614483
+    ],
+    [
+     6.178568,
+     49.614445
+    ],
+    [
+     6.178551,
+     49.614407
+    ],
+    [
+     6.178534,
+     49.61437
+    ],
+    [
+     6.178517,
+     49.614332
+    ],
+    [
+     6.1785,
+     49.614294
+    ],
+    [
+     6.178483,
+     49.614257
+    ],
+    [
+     6.178466,
+     49.614219
+    ],
+    [
+     6.178449,
+     49.614181
+    ],
+    [
+     6.178433,
+     49.614149
+    ],
+    [
+     6.178416,
+     49.614116
+    ],
+    [
+     6.178399,
+     49.614084
+    ],
+    [
+     6.17836,
+     49.614007
+    ],
+    [
+     6.178322,
+     49.613931
+    ],
+    [
+     6.178257,
+     49.61381
+    ],
+    [
+     6.178235,
+     49.61377
+    ],
+    [
+     6.178192,
+     49.613689
+    ],
+    [
+     6.178167,
+     49.613647
+    ],
+    [
+     6.178161,
+     49.613637
+    ]
+   ],
+   "id": "88384",
+   "junction": {
+    "distance_km": 0.11,
+    "exit": "7",
+    "name": "Hamm"
+   },
+   "kind": "fixe",
+   "lanes": "Voie lente [fermée]",
+   "lat": 49.614332,
+   "location_text": "A1 direction Gasperich\nentre bretelle Hamm: entrée vers Gasperich\net bretelle Hamm: entrée vers Gasperich",
+   "lon": 6.178517,
+   "name": "réfections locales",
+   "road": "A1 direction Gasperich",
+   "road_class": "A",
+   "road_number": "A1",
+   "start_at": "2026-12-29T23:00",
+   "works": "Entretien: Voirie"
+  },
+  {
    "changed_at": "2026-12-29T11:00",
    "detour": "",
    "display": {
@@ -31067,9 +31479,847 @@
    "road_number": "N5",
    "start_at": "2026-12-21T08:00",
    "works": "Construction: Voirie"
+  },
+  {
+   "changed_at": "2026-12-29T15:00",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": {
+      "from": "Anschlussstelle R4-C (Foetz: Auffahrt Richtung Cessange)",
+      "to": "Anschlussstelle Hollerich"
+     },
+     "detour": [],
+     "direction": "Hollerich",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Rechter Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      },
+      {
+       "text": "Standstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "A4",
+     "translated": true,
+     "works": "Instandhaltung: Straße",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": {
+      "from": "Junction R4-C (Foetz: entry towards Cessange)",
+      "to": "Junction Hollerich"
+     },
+     "detour": [],
+     "direction": "Hollerich",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Right lane closed",
+       "type": "closed",
+       "value": null
+      },
+      {
+       "text": "Hard shoulder closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "A4",
+     "translated": true,
+     "works": "Maintenance: Road",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": {
+      "from": "Bretelle R4-C (Foetz: entrée vers Cessange)",
+      "to": "Bretelle Hollerich"
+     },
+     "detour": [],
+     "direction": "Hollerich",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie lente fermée",
+       "type": "closed",
+       "value": null
+      },
+      {
+       "text": "BAU fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "A4",
+     "translated": false,
+     "works": "Entretien: Voirie",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2026-12-29T20:00",
+   "first_seen": "2026-12-29T15:00",
+   "geom": [
+    [
+     5.993476,
+     49.515169
+    ],
+    [
+     5.993783,
+     49.515269
+    ],
+    [
+     5.994197,
+     49.515418
+    ],
+    [
+     5.99461,
+     49.515578
+    ],
+    [
+     5.994979,
+     49.515733
+    ],
+    [
+     5.995351,
+     49.515906
+    ],
+    [
+     5.995736,
+     49.516094
+    ],
+    [
+     5.996078,
+     49.51627
+    ],
+    [
+     5.996403,
+     49.516449
+    ],
+    [
+     5.996763,
+     49.516651
+    ],
+    [
+     5.997107,
+     49.516846
+    ],
+    [
+     5.997462,
+     49.517042
+    ],
+    [
+     5.997794,
+     49.517225
+    ],
+    [
+     5.998081,
+     49.517381
+    ],
+    [
+     5.998392,
+     49.517546
+    ],
+    [
+     5.998756,
+     49.517738
+    ],
+    [
+     5.999119,
+     49.51793
+    ],
+    [
+     5.999483,
+     49.518125
+    ],
+    [
+     5.99982,
+     49.518308
+    ],
+    [
+     6.000132,
+     49.518487
+    ],
+    [
+     6.000465,
+     49.518684
+    ],
+    [
+     6.000778,
+     49.518879
+    ],
+    [
+     6.001075,
+     49.519068
+    ],
+    [
+     6.001363,
+     49.51926
+    ],
+    [
+     6.00166,
+     49.519463
+    ],
+    [
+     6.001961,
+     49.519677
+    ],
+    [
+     6.002217,
+     49.519864
+    ],
+    [
+     6.002486,
+     49.520067
+    ],
+    [
+     6.002782,
+     49.520303
+    ],
+    [
+     6.003052,
+     49.520527
+    ],
+    [
+     6.003315,
+     49.520751
+    ],
+    [
+     6.003588,
+     49.520991
+    ],
+    [
+     6.003904,
+     49.521287
+    ],
+    [
+     6.004115,
+     49.521494
+    ],
+    [
+     6.00435,
+     49.521734
+    ],
+    [
+     6.004593,
+     49.521988
+    ],
+    [
+     6.004828,
+     49.522244
+    ],
+    [
+     6.005063,
+     49.5225
+    ],
+    [
+     6.005292,
+     49.522752
+    ],
+    [
+     6.005536,
+     49.523015
+    ],
+    [
+     6.005746,
+     49.523241
+    ],
+    [
+     6.005938,
+     49.523452
+    ],
+    [
+     6.006162,
+     49.523697
+    ],
+    [
+     6.006445,
+     49.524002
+    ],
+    [
+     6.006782,
+     49.524368
+    ],
+    [
+     6.00703,
+     49.524627
+    ],
+    [
+     6.007284,
+     49.524868
+    ],
+    [
+     6.007539,
+     49.525103
+    ],
+    [
+     6.007784,
+     49.525312
+    ],
+    [
+     6.00806,
+     49.525535
+    ],
+    [
+     6.008355,
+     49.525754
+    ],
+    [
+     6.008658,
+     49.525966
+    ],
+    [
+     6.008948,
+     49.52616
+    ],
+    [
+     6.009223,
+     49.526328
+    ],
+    [
+     6.009517,
+     49.5265
+    ],
+    [
+     6.009797,
+     49.526652
+    ],
+    [
+     6.01011,
+     49.526816
+    ],
+    [
+     6.010458,
+     49.526986
+    ],
+    [
+     6.010805,
+     49.527149
+    ],
+    [
+     6.011168,
+     49.527315
+    ],
+    [
+     6.011546,
+     49.527485
+    ],
+    [
+     6.011932,
+     49.527657
+    ],
+    [
+     6.012288,
+     49.527821
+    ],
+    [
+     6.012604,
+     49.527972
+    ],
+    [
+     6.0129,
+     49.528118
+    ],
+    [
+     6.013249,
+     49.528303
+    ],
+    [
+     6.013553,
+     49.528471
+    ],
+    [
+     6.01386,
+     49.528653
+    ],
+    [
+     6.014167,
+     49.528848
+    ],
+    [
+     6.014481,
+     49.529065
+    ],
+    [
+     6.014765,
+     49.529269
+    ],
+    [
+     6.015049,
+     49.529484
+    ],
+    [
+     6.015294,
+     49.529683
+    ],
+    [
+     6.015532,
+     49.529887
+    ],
+    [
+     6.015788,
+     49.530119
+    ],
+    [
+     6.016047,
+     49.530359
+    ],
+    [
+     6.016304,
+     49.5306
+    ],
+    [
+     6.01657,
+     49.530853
+    ],
+    [
+     6.016838,
+     49.531107
+    ],
+    [
+     6.017058,
+     49.531308
+    ]
+   ],
+   "id": "88387",
+   "junction": {
+    "distance_km": 0.0,
+    "exit": "4",
+    "name": "Foetz"
+   },
+   "kind": "fixe",
+   "lanes": "Voie lente [fermée]\nBAU [fermée]",
+   "lat": 49.523129,
+   "location_text": "A4 direction Hollerich\nentre bretelle R4-C (Foetz: entrée vers Cessange)\net bretelle Hollerich",
+   "lon": 6.005643,
+   "name": "Chantier Mobile Heckenschéier",
+   "road": "A4 direction Hollerich",
+   "road_class": "A",
+   "road_number": "A4",
+   "start_at": "2026-12-29T15:00",
+   "works": "Entretien: Voirie"
+  },
+  {
+   "changed_at": "2026-12-29T15:00",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": null,
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Linker Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      },
+      {
+       "text": "Rechter Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Anschlussstelle Differdange",
+      "Ausfahrt von Pétange"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Instandhaltung: Straße",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": null,
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Left lane closed",
+       "type": "closed",
+       "value": null
+      },
+      {
+       "text": "Right lane closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Junction Differdange",
+      "Exit from Pétange"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Maintenance: Road",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": null,
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie rapide fermée",
+       "type": "closed",
+       "value": null
+      },
+      {
+       "text": "Voie lente fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Bretelle Differdange",
+      "Sortie depuis Pétange"
+     ],
+     "road": "A13",
+     "translated": false,
+     "works": "Entretien: Voirie",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2026-12-30T12:59",
+   "first_seen": "2026-12-29T15:00",
+   "geom": [
+    [
+     5.92509,
+     49.536029
+    ],
+    [
+     5.92512,
+     49.535999
+    ],
+    [
+     5.925156,
+     49.535963
+    ],
+    [
+     5.925192,
+     49.53593
+    ],
+    [
+     5.925228,
+     49.535897
+    ],
+    [
+     5.925264,
+     49.535863
+    ],
+    [
+     5.9253,
+     49.53583
+    ],
+    [
+     5.925336,
+     49.535796
+    ],
+    [
+     5.925372,
+     49.535763
+    ],
+    [
+     5.92541,
+     49.535729
+    ],
+    [
+     5.925448,
+     49.535696
+    ],
+    [
+     5.925486,
+     49.535662
+    ],
+    [
+     5.925525,
+     49.535629
+    ],
+    [
+     5.925563,
+     49.535595
+    ],
+    [
+     5.925601,
+     49.535562
+    ],
+    [
+     5.925639,
+     49.535528
+    ],
+    [
+     5.925673,
+     49.535499
+    ],
+    [
+     5.925707,
+     49.53547
+    ],
+    [
+     5.92574,
+     49.53544
+    ],
+    [
+     5.925774,
+     49.535411
+    ],
+    [
+     5.925802,
+     49.535383
+    ],
+    [
+     5.92583,
+     49.535354
+    ],
+    [
+     5.925858,
+     49.535326
+    ],
+    [
+     5.925891,
+     49.535293
+    ],
+    [
+     5.925924,
+     49.535259
+    ],
+    [
+     5.925951,
+     49.53523
+    ],
+    [
+     5.925979,
+     49.535201
+    ],
+    [
+     5.926006,
+     49.535173
+    ],
+    [
+     5.926033,
+     49.535144
+    ],
+    [
+     5.926069,
+     49.535109
+    ],
+    [
+     5.926105,
+     49.535075
+    ],
+    [
+     5.926137,
+     49.535038
+    ],
+    [
+     5.926169,
+     49.535001
+    ],
+    [
+     5.9262,
+     49.534963
+    ],
+    [
+     5.926225,
+     49.534932
+    ],
+    [
+     5.92625,
+     49.5349
+    ],
+    [
+     5.926274,
+     49.534869
+    ],
+    [
+     5.926299,
+     49.534837
+    ],
+    [
+     5.926328,
+     49.534802
+    ],
+    [
+     5.926358,
+     49.534767
+    ],
+    [
+     5.926387,
+     49.534731
+    ],
+    [
+     5.926417,
+     49.534696
+    ],
+    [
+     5.926446,
+     49.534661
+    ],
+    [
+     5.926476,
+     49.534625
+    ],
+    [
+     5.926505,
+     49.53459
+    ],
+    [
+     5.926535,
+     49.534553
+    ],
+    [
+     5.926565,
+     49.534516
+    ],
+    [
+     5.926595,
+     49.534479
+    ],
+    [
+     5.926626,
+     49.534443
+    ],
+    [
+     5.926656,
+     49.534406
+    ],
+    [
+     5.926686,
+     49.534369
+    ],
+    [
+     5.926704,
+     49.534347
+    ],
+    [
+     5.926721,
+     49.534325
+    ],
+    [
+     5.926743,
+     49.534294
+    ],
+    [
+     5.926764,
+     49.534262
+    ],
+    [
+     5.926786,
+     49.534231
+    ],
+    [
+     5.926808,
+     49.534199
+    ],
+    [
+     5.92683,
+     49.534162
+    ],
+    [
+     5.926853,
+     49.534125
+    ],
+    [
+     5.926875,
+     49.534088
+    ],
+    [
+     5.926897,
+     49.534052
+    ],
+    [
+     5.926919,
+     49.534015
+    ],
+    [
+     5.926941,
+     49.533978
+    ],
+    [
+     5.926969,
+     49.533938
+    ],
+    [
+     5.926997,
+     49.533899
+    ],
+    [
+     5.927024,
+     49.533859
+    ],
+    [
+     5.927052,
+     49.53382
+    ],
+    [
+     5.927079,
+     49.53378
+    ],
+    [
+     5.927107,
+     49.533741
+    ],
+    [
+     5.927134,
+     49.533701
+    ],
+    [
+     5.927162,
+     49.533662
+    ],
+    [
+     5.927189,
+     49.533622
+    ],
+    [
+     5.927215,
+     49.533586
+    ],
+    [
+     5.92724,
+     49.533549
+    ],
+    [
+     5.927265,
+     49.533513
+    ],
+    [
+     5.927291,
+     49.533476
+    ],
+    [
+     5.927307,
+     49.533453
+    ]
+   ],
+   "id": "88388",
+   "junction": {
+    "distance_km": 0.07,
+    "exit": "3",
+    "name": "Differdange"
+   },
+   "kind": "fixe",
+   "lanes": "Voie rapide [fermée]\nVoie lente [fermée]",
+   "lat": 49.534802,
+   "location_text": "A13 direction Schengen\nBretelle Differdange\nsortie depuis Pétange\nentre bretelle Differdange: sortie depuis Pétange\net bretelle Differdange: sortie depuis Pétange",
+   "lon": 5.926328,
+   "name": "Hecke lueden",
+   "road": "A13 direction Schengen",
+   "road_class": "A",
+   "road_number": "A13",
+   "start_at": "2026-12-30T09:00",
+   "works": "Entretien: Voirie"
   }
  ],
- "data_changed_at": "2026-12-29T11:00",
+ "data_changed_at": "2026-12-29T15:00",
  "schema_version": 1,
  "source": {
   "license": "CC0",
