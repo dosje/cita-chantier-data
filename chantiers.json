@@ -30663,6 +30663,541 @@
    "works": "Entretien: Glissement de terrain"
   },
   {
+   "changed_at": "2026-12-31T12:00",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": null,
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Rechter Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Instandhaltung: Tunnel",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": null,
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Right lane closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Maintenance: Tunnel",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": null,
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie lente fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": false,
+     "works": "Entretien: Tunnel",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2027-01-05T13:00",
+   "first_seen": "2026-12-31T12:00",
+   "geom": [
+    [
+     6.278081,
+     49.517622
+    ],
+    [
+     6.280845,
+     49.516847
+    ],
+    [
+     6.285189,
+     49.515616
+    ],
+    [
+     6.285424,
+     49.515549
+    ],
+    [
+     6.285465,
+     49.515538
+    ]
+   ],
+   "id": "88348",
+   "junction": {
+    "distance_km": 0.57,
+    "exit": "12",
+    "name": "Mondorf"
+   },
+   "kind": "fixe",
+   "lanes": "Voie lente [fermée]",
+   "lat": 49.515616,
+   "location_text": "A13 direction Schengen\nTMO (Tunnel Mondorf)",
+   "lon": 6.285189,
+   "name": "Inspection gaines",
+   "road": "A13 direction Schengen",
+   "road_class": "A",
+   "road_number": "A13",
+   "start_at": "2027-01-05T07:30",
+   "works": "Entretien: Tunnel"
+  },
+  {
+   "changed_at": "2026-12-31T12:00",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": null,
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Linker Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Instandhaltung: Tunnel",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": null,
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Left lane closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Maintenance: Tunnel",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": null,
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie rapide fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": false,
+     "works": "Entretien: Tunnel",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2027-01-06T13:00",
+   "first_seen": "2026-12-31T12:00",
+   "geom": [
+    [
+     6.278081,
+     49.517622
+    ],
+    [
+     6.280845,
+     49.516847
+    ],
+    [
+     6.285189,
+     49.515616
+    ],
+    [
+     6.285424,
+     49.515549
+    ],
+    [
+     6.285465,
+     49.515538
+    ]
+   ],
+   "id": "88349",
+   "junction": {
+    "distance_km": 0.57,
+    "exit": "12",
+    "name": "Mondorf"
+   },
+   "kind": "fixe",
+   "lanes": "Voie rapide [fermée]",
+   "lat": 49.515616,
+   "location_text": "A13 direction Schengen\nTMO (Tunnel Mondorf)",
+   "lon": 6.285189,
+   "name": "Inspection gaines",
+   "road": "A13 direction Schengen",
+   "road_class": "A",
+   "road_number": "A13",
+   "start_at": "2027-01-06T07:30",
+   "works": "Entretien: Tunnel"
+  },
+  {
+   "changed_at": "2026-12-31T12:00",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": null,
+     "detour": [],
+     "direction": "Pétange",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Linker Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Instandhaltung: Tunnel",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": null,
+     "detour": [],
+     "direction": "Pétange",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Left lane closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Maintenance: Tunnel",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": null,
+     "detour": [],
+     "direction": "Pétange",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie rapide fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": false,
+     "works": "Entretien: Tunnel",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2027-01-06T13:00",
+   "first_seen": "2026-12-31T12:00",
+   "geom": [
+    [
+     6.285488,
+     49.515639
+    ],
+    [
+     6.285288,
+     49.515696
+    ],
+    [
+     6.281736,
+     49.516703
+    ],
+    [
+     6.278118,
+     49.517717
+    ],
+    [
+     6.278115,
+     49.517718
+    ]
+   ],
+   "id": "88350",
+   "junction": {
+    "distance_km": 0.57,
+    "exit": "12",
+    "name": "Mondorf"
+   },
+   "kind": "fixe",
+   "lanes": "Voie rapide [fermée]",
+   "lat": 49.516703,
+   "location_text": "A13 direction Pétange\nTMO (Tunnel Mondorf)",
+   "lon": 6.281736,
+   "name": "Inspection gaines",
+   "road": "A13 direction Pétange",
+   "road_class": "A",
+   "road_number": "A13",
+   "start_at": "2027-01-06T09:00",
+   "works": "Entretien: Tunnel"
+  },
+  {
+   "changed_at": "2026-12-31T12:00",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": null,
+     "detour": [],
+     "direction": "Pétange",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Rechter Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Instandhaltung: Tunnel",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": null,
+     "detour": [],
+     "direction": "Pétange",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Right lane closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Maintenance: Tunnel",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": null,
+     "detour": [],
+     "direction": "Pétange",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie lente fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": false,
+     "works": "Entretien: Tunnel",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2027-01-07T16:00",
+   "first_seen": "2026-12-31T12:00",
+   "geom": [
+    [
+     6.285488,
+     49.515639
+    ],
+    [
+     6.285288,
+     49.515696
+    ],
+    [
+     6.281736,
+     49.516703
+    ],
+    [
+     6.278118,
+     49.517717
+    ],
+    [
+     6.278115,
+     49.517718
+    ]
+   ],
+   "id": "88351",
+   "junction": {
+    "distance_km": 0.57,
+    "exit": "12",
+    "name": "Mondorf"
+   },
+   "kind": "fixe",
+   "lanes": "Voie lente [fermée]",
+   "lat": 49.516703,
+   "location_text": "A13 direction Pétange\nTMO (Tunnel Mondorf)",
+   "lon": 6.281736,
+   "name": "Inspection gaines",
+   "road": "A13 direction Pétange",
+   "road_class": "A",
+   "road_number": "A13",
+   "start_at": "2027-01-07T09:00",
+   "works": "Entretien: Tunnel"
+  },
+  {
+   "changed_at": "2026-12-31T12:00",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": null,
+     "detour": [],
+     "direction": "Pétange",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Linker Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Instandhaltung: Tunnel",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": null,
+     "detour": [],
+     "direction": "Pétange",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Left lane closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": true,
+     "works": "Maintenance: Tunnel",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": null,
+     "detour": [],
+     "direction": "Pétange",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie rapide fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "TMO (Tunnel Mondorf)"
+     ],
+     "road": "A13",
+     "translated": false,
+     "works": "Entretien: Tunnel",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2027-01-08T16:00",
+   "first_seen": "2026-12-31T12:00",
+   "geom": [
+    [
+     6.285488,
+     49.515639
+    ],
+    [
+     6.285288,
+     49.515696
+    ],
+    [
+     6.281736,
+     49.516703
+    ],
+    [
+     6.278118,
+     49.517717
+    ],
+    [
+     6.278115,
+     49.517718
+    ]
+   ],
+   "id": "88352",
+   "junction": {
+    "distance_km": 0.57,
+    "exit": "12",
+    "name": "Mondorf"
+   },
+   "kind": "fixe",
+   "lanes": "Voie rapide [fermée]",
+   "lat": 49.516703,
+   "location_text": "A13 direction Pétange\nTMO (Tunnel Mondorf)",
+   "lon": 6.281736,
+   "name": "Inspection gaines",
+   "road": "A13 direction Pétange",
+   "road_class": "A",
+   "road_number": "A13",
+   "start_at": "2027-01-08T09:00",
+   "works": "Entretien: Tunnel"
+  },
+  {
    "changed_at": "2026-12-29T11:00",
    "detour": "",
    "display": {
@@ -31309,9 +31844,416 @@
    "road_number": "A13",
    "start_at": "2026-12-31T09:00",
    "works": "Réfection: Glissières"
+  },
+  {
+   "changed_at": "2026-12-31T12:00",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": null,
+     "detour": [],
+     "direction": "Esch-Raemerich",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Rechter Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Anschlussstelle R2-E (Leudelange Sud: Auffahrt Richtung Esch)"
+     ],
+     "road": "A4",
+     "translated": true,
+     "works": "Instandhaltung: Straße",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": null,
+     "detour": [],
+     "direction": "Esch-Raemerich",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Right lane closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Junction R2-E (Leudelange Sud: entry towards Esch)"
+     ],
+     "road": "A4",
+     "translated": true,
+     "works": "Maintenance: Road",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": null,
+     "detour": [],
+     "direction": "Esch-Raemerich",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie lente fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [
+      "Bretelle R2-E (Leudelange Sud: entrée vers Esch)"
+     ],
+     "road": "A4",
+     "translated": false,
+     "works": "Entretien: Voirie",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2027-01-03T13:00",
+   "first_seen": "2026-12-31T12:00",
+   "geom": [
+    [
+     6.087255,
+     49.569813
+    ],
+    [
+     6.087057,
+     49.569408
+    ],
+    [
+     6.086831,
+     49.569002
+    ],
+    [
+     6.086589,
+     49.568603
+    ],
+    [
+     6.08633,
+     49.568214
+    ],
+    [
+     6.086028,
+     49.567812
+    ],
+    [
+     6.085709,
+     49.567422
+    ],
+    [
+     6.085376,
+     49.56706
+    ],
+    [
+     6.085066,
+     49.56675
+    ],
+    [
+     6.084713,
+     49.566411
+    ],
+    [
+     6.084329,
+     49.566074
+    ],
+    [
+     6.083902,
+     49.565729
+    ],
+    [
+     6.083492,
+     49.565425
+    ],
+    [
+     6.083023,
+     49.565103
+    ],
+    [
+     6.082505,
+     49.564782
+    ],
+    [
+     6.081994,
+     49.564491
+    ],
+    [
+     6.081495,
+     49.56423
+    ],
+    [
+     6.080974,
+     49.563975
+    ],
+    [
+     6.080446,
+     49.563738
+    ],
+    [
+     6.079914,
+     49.563517
+    ],
+    [
+     6.079327,
+     49.563293
+    ],
+    [
+     6.078772,
+     49.563102
+    ],
+    [
+     6.078175,
+     49.562916
+    ],
+    [
+     6.077569,
+     49.562744
+    ],
+    [
+     6.076978,
+     49.56259
+    ],
+    [
+     6.076369,
+     49.562446
+    ],
+    [
+     6.075743,
+     49.562316
+    ],
+    [
+     6.075053,
+     49.562181
+    ],
+    [
+     6.074435,
+     49.562067
+    ],
+    [
+     6.073816,
+     49.561964
+    ],
+    [
+     6.073177,
+     49.561864
+    ],
+    [
+     6.072545,
+     49.561767
+    ],
+    [
+     6.071892,
+     49.561674
+    ],
+    [
+     6.071287,
+     49.56159
+    ],
+    [
+     6.070631,
+     49.561498
+    ],
+    [
+     6.069973,
+     49.561405
+    ],
+    [
+     6.069307,
+     49.561309
+    ],
+    [
+     6.068645,
+     49.561211
+    ],
+    [
+     6.067994,
+     49.561106
+    ],
+    [
+     6.067388,
+     49.561003
+    ],
+    [
+     6.06668,
+     49.560873
+    ],
+    [
+     6.066067,
+     49.560742
+    ],
+    [
+     6.06533,
+     49.560575
+    ],
+    [
+     6.064704,
+     49.560423
+    ],
+    [
+     6.064073,
+     49.560257
+    ],
+    [
+     6.063464,
+     49.560084
+    ],
+    [
+     6.062859,
+     49.559902
+    ],
+    [
+     6.062242,
+     49.559706
+    ],
+    [
+     6.061641,
+     49.559505
+    ],
+    [
+     6.061039,
+     49.559293
+    ],
+    [
+     6.060445,
+     49.559065
+    ],
+    [
+     6.059882,
+     49.558837
+    ],
+    [
+     6.059333,
+     49.558602
+    ],
+    [
+     6.058726,
+     49.558332
+    ],
+    [
+     6.058202,
+     49.558085
+    ],
+    [
+     6.057698,
+     49.557836
+    ],
+    [
+     6.057191,
+     49.557573
+    ],
+    [
+     6.056689,
+     49.557298
+    ],
+    [
+     6.056192,
+     49.557019
+    ],
+    [
+     6.055719,
+     49.556726
+    ],
+    [
+     6.055334,
+     49.556489
+    ],
+    [
+     6.054875,
+     49.556188
+    ],
+    [
+     6.054414,
+     49.555879
+    ],
+    [
+     6.053966,
+     49.555573
+    ],
+    [
+     6.053522,
+     49.555256
+    ],
+    [
+     6.053079,
+     49.554934
+    ],
+    [
+     6.052596,
+     49.554561
+    ],
+    [
+     6.052184,
+     49.554237
+    ],
+    [
+     6.051772,
+     49.553903
+    ],
+    [
+     6.051359,
+     49.553561
+    ],
+    [
+     6.05095,
+     49.553215
+    ],
+    [
+     6.050538,
+     49.552866
+    ],
+    [
+     6.050125,
+     49.55252
+    ],
+    [
+     6.049711,
+     49.552173
+    ],
+    [
+     6.049294,
+     49.551823
+    ],
+    [
+     6.048881,
+     49.551475
+    ],
+    [
+     6.048471,
+     49.551129
+    ],
+    [
+     6.04806,
+     49.550783
+    ],
+    [
+     6.047644,
+     49.550432
+    ],
+    [
+     6.047261,
+     49.550109
+    ]
+   ],
+   "id": "88390",
+   "junction": {
+    "distance_km": 0.01,
+    "exit": "2",
+    "name": "Leudelange-Sud"
+   },
+   "kind": "fixe",
+   "lanes": "Voie lente [fermée]",
+   "lat": 49.560932,
+   "location_text": "A4 direction Esch-Raemerich\nentre bretelle R2-E (Leudelange Sud: entrée vers Esch)\net bretelle R2-E (Leudelange Sud: entrée vers Esch)",
+   "lon": 6.066994,
+   "name": "Heckeschéier",
+   "road": "A4 direction Esch-Raemerich",
+   "road_class": "A",
+   "road_number": "A4",
+   "start_at": "2027-01-02T07:30",
+   "works": "Entretien: Voirie"
   }
  ],
- "data_changed_at": "2026-12-31T09:45",
+ "data_changed_at": "2026-12-31T12:00",
  "schema_version": 1,
  "source": {
   "license": "CC0",
