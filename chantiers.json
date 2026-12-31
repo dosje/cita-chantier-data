@@ -32676,9 +32676,1518 @@
    "road_number": "A3",
    "start_at": "2027-01-01T16:00",
    "works": "Réfection: Tapis"
+  },
+  {
+   "changed_at": "2026-12-31T14:15",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": null,
+     "detour": [],
+     "direction": null,
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Vollsperrung (außer Baustellenverkehr)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [
+      "In Heiderscheidergrund"
+     ],
+     "road": "N27",
+     "translated": true,
+     "works": "Instandhaltung: Grünpflege",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": null,
+     "detour": [],
+     "direction": null,
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Road closed (except site traffic)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [
+      "In Heiderscheidergrund"
+     ],
+     "road": "N27",
+     "translated": true,
+     "works": "Maintenance: Planting",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": null,
+     "detour": [],
+     "direction": null,
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Route barrée totalement (excepté chantier)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [
+      "À Heiderscheidergrund"
+     ],
+     "road": "N27",
+     "translated": false,
+     "works": "Entretien: Plantations",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2027-01-05T17:30",
+   "first_seen": "2026-12-31T14:15",
+   "geom": [
+    [
+     5.962809,
+     49.907944
+    ],
+    [
+     5.962803,
+     49.907945
+    ],
+    [
+     5.962782,
+     49.90795
+    ],
+    [
+     5.962694,
+     49.907961
+    ],
+    [
+     5.962626,
+     49.907964
+    ],
+    [
+     5.962543,
+     49.907948
+    ],
+    [
+     5.962458,
+     49.907925
+    ],
+    [
+     5.962352,
+     49.907891
+    ],
+    [
+     5.962255,
+     49.907836
+    ],
+    [
+     5.962145,
+     49.907758
+    ],
+    [
+     5.96206,
+     49.907707
+    ],
+    [
+     5.961933,
+     49.907661
+    ],
+    [
+     5.961764,
+     49.907629
+    ],
+    [
+     5.961483,
+     49.907609
+    ],
+    [
+     5.961143,
+     49.907598
+    ],
+    [
+     5.960633,
+     49.907587
+    ],
+    [
+     5.960289,
+     49.907566
+    ],
+    [
+     5.959943,
+     49.907542
+    ],
+    [
+     5.95964,
+     49.907519
+    ],
+    [
+     5.959401,
+     49.907486
+    ],
+    [
+     5.959139,
+     49.907435
+    ],
+    [
+     5.95888,
+     49.907391
+    ],
+    [
+     5.958695,
+     49.907358
+    ],
+    [
+     5.95847,
+     49.90732
+    ],
+    [
+     5.958324,
+     49.907284
+    ],
+    [
+     5.958194,
+     49.90723
+    ],
+    [
+     5.957931,
+     49.907106
+    ],
+    [
+     5.957603,
+     49.906942
+    ],
+    [
+     5.957248,
+     49.906773
+    ],
+    [
+     5.956939,
+     49.906626
+    ],
+    [
+     5.956791,
+     49.906552
+    ],
+    [
+     5.956676,
+     49.906493
+    ],
+    [
+     5.956566,
+     49.906423
+    ],
+    [
+     5.956408,
+     49.906326
+    ],
+    [
+     5.956227,
+     49.906206
+    ],
+    [
+     5.956051,
+     49.906092
+    ],
+    [
+     5.955837,
+     49.905966
+    ],
+    [
+     5.955693,
+     49.905882
+    ],
+    [
+     5.955585,
+     49.905816
+    ],
+    [
+     5.95548,
+     49.905762
+    ],
+    [
+     5.955349,
+     49.905718
+    ],
+    [
+     5.955235,
+     49.905699
+    ],
+    [
+     5.955092,
+     49.905689
+    ],
+    [
+     5.954902,
+     49.9057
+    ],
+    [
+     5.954727,
+     49.905713
+    ],
+    [
+     5.954491,
+     49.905725
+    ],
+    [
+     5.954383,
+     49.905721
+    ],
+    [
+     5.954239,
+     49.905701
+    ],
+    [
+     5.95407,
+     49.905647
+    ],
+    [
+     5.953963,
+     49.905604
+    ],
+    [
+     5.953688,
+     49.905495
+    ],
+    [
+     5.953645,
+     49.90548
+    ],
+    [
+     5.953605,
+     49.905525
+    ]
+   ],
+   "id": "88392",
+   "junction": null,
+   "kind": "fixe",
+   "lanes": "[Route barrée totalement] Excepté chantier\nExcepté Bus de ligne et bus scolaire",
+   "lat": 49.907106,
+   "location_text": "N27\nentre Heiderscheidergrund\net Heiderscheidergrund",
+   "lon": 5.957931,
+   "name": "Déboisement N27",
+   "road": "N27",
+   "road_class": "N",
+   "road_number": "N27",
+   "start_at": "2027-01-04T08:00",
+   "works": "Entretien: Plantations"
+  },
+  {
+   "changed_at": "2026-12-31T14:15",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": {
+      "from": "Heiderscheidergrund",
+      "to": "Tadler"
+     },
+     "detour": [],
+     "direction": null,
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Vollsperrung (außer Baustellenverkehr)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "N27",
+     "translated": true,
+     "works": "Instandhaltung: Grünpflege",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": {
+      "from": "Heiderscheidergrund",
+      "to": "Tadler"
+     },
+     "detour": [],
+     "direction": null,
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Road closed (except site traffic)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "N27",
+     "translated": true,
+     "works": "Maintenance: Planting",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": {
+      "from": "Heiderscheidergrund",
+      "to": "Tadler"
+     },
+     "detour": [],
+     "direction": null,
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Route barrée totalement (excepté chantier)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "N27",
+     "translated": false,
+     "works": "Entretien: Plantations",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2027-01-19T17:30",
+   "first_seen": "2026-12-31T14:15",
+   "geom": [
+    [
+     6.002335,
+     49.91552
+    ],
+    [
+     6.002301,
+     49.915063
+    ],
+    [
+     6.002082,
+     49.914867
+    ],
+    [
+     6.001319,
+     49.914607
+    ],
+    [
+     6.000686,
+     49.914424
+    ],
+    [
+     6.000085,
+     49.91437
+    ],
+    [
+     5.999041,
+     49.914387
+    ],
+    [
+     5.997775,
+     49.914545
+    ],
+    [
+     5.995746,
+     49.914745
+    ],
+    [
+     5.993869,
+     49.914834
+    ],
+    [
+     5.992276,
+     49.914917
+    ],
+    [
+     5.991861,
+     49.914946
+    ],
+    [
+     5.991405,
+     49.914888
+    ],
+    [
+     5.990646,
+     49.914861
+    ],
+    [
+     5.989401,
+     49.914776
+    ],
+    [
+     5.988372,
+     49.914668
+    ],
+    [
+     5.987633,
+     49.914604
+    ],
+    [
+     5.987233,
+     49.914645
+    ],
+    [
+     5.986896,
+     49.914672
+    ],
+    [
+     5.986661,
+     49.914571
+    ],
+    [
+     5.986209,
+     49.914326
+    ],
+    [
+     5.985685,
+     49.914056
+    ],
+    [
+     5.984922,
+     49.913578
+    ],
+    [
+     5.984434,
+     49.913162
+    ],
+    [
+     5.983935,
+     49.912594
+    ],
+    [
+     5.983747,
+     49.912218
+    ],
+    [
+     5.983785,
+     49.911959
+    ],
+    [
+     5.983765,
+     49.911754
+    ],
+    [
+     5.983302,
+     49.911349
+    ],
+    [
+     5.982095,
+     49.910608
+    ],
+    [
+     5.9817,
+     49.910534
+    ],
+    [
+     5.981432,
+     49.910666
+    ],
+    [
+     5.981109,
+     49.910908
+    ],
+    [
+     5.980669,
+     49.911149
+    ],
+    [
+     5.980265,
+     49.911443
+    ],
+    [
+     5.979925,
+     49.911696
+    ],
+    [
+     5.979573,
+     49.911799
+    ],
+    [
+     5.97925,
+     49.911892
+    ],
+    [
+     5.978999,
+     49.912114
+    ],
+    [
+     5.978713,
+     49.912315
+    ],
+    [
+     5.978246,
+     49.912472
+    ],
+    [
+     5.977787,
+     49.912549
+    ],
+    [
+     5.977456,
+     49.91254
+    ],
+    [
+     5.977303,
+     49.912443
+    ],
+    [
+     5.97714,
+     49.912266
+    ],
+    [
+     5.976923,
+     49.912141
+    ],
+    [
+     5.976581,
+     49.912083
+    ],
+    [
+     5.97612,
+     49.912054
+    ],
+    [
+     5.975583,
+     49.911931
+    ],
+    [
+     5.975138,
+     49.911777
+    ],
+    [
+     5.974508,
+     49.911408
+    ],
+    [
+     5.974074,
+     49.911108
+    ],
+    [
+     5.973781,
+     49.910796
+    ],
+    [
+     5.973593,
+     49.910384
+    ],
+    [
+     5.973582,
+     49.909936
+    ],
+    [
+     5.973574,
+     49.909581
+    ],
+    [
+     5.973393,
+     49.909309
+    ],
+    [
+     5.9731,
+     49.909179
+    ],
+    [
+     5.972265,
+     49.909173
+    ],
+    [
+     5.971572,
+     49.909143
+    ],
+    [
+     5.970425,
+     49.909151
+    ],
+    [
+     5.969629,
+     49.909276
+    ],
+    [
+     5.968729,
+     49.909467
+    ],
+    [
+     5.968204,
+     49.909628
+    ],
+    [
+     5.967758,
+     49.909709
+    ],
+    [
+     5.967583,
+     49.909678
+    ],
+    [
+     5.967594,
+     49.909544
+    ],
+    [
+     5.968005,
+     49.90917
+    ],
+    [
+     5.968269,
+     49.908929
+    ],
+    [
+     5.968283,
+     49.908787
+    ],
+    [
+     5.967731,
+     49.90848
+    ],
+    [
+     5.96723,
+     49.908228
+    ],
+    [
+     5.96666,
+     49.907971
+    ],
+    [
+     5.965847,
+     49.907741
+    ],
+    [
+     5.965043,
+     49.907561
+    ],
+    [
+     5.964564,
+     49.907494
+    ],
+    [
+     5.964126,
+     49.90754
+    ],
+    [
+     5.963673,
+     49.907651
+    ],
+    [
+     5.963111,
+     49.907847
+    ],
+    [
+     5.962809,
+     49.907944
+    ]
+   ],
+   "id": "88393",
+   "junction": null,
+   "kind": "fixe",
+   "lanes": "[Route barrée totalement] Excepté chantier\nExcepté Bus de ligne et bus scolaire",
+   "lat": 49.9124,
+   "location_text": "N27\nentre Heiderscheidergrund\net Tadler",
+   "lon": 5.978512,
+   "name": "Déboisement N27",
+   "road": "N27",
+   "road_class": "N",
+   "road_number": "N27",
+   "start_at": "2027-01-06T08:00",
+   "works": "Entretien: Plantations"
+  },
+  {
+   "changed_at": "2026-12-31T14:15",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": {
+      "from": "Tadler",
+      "to": "Bockholtz (Goesdorf)"
+     },
+     "detour": [],
+     "direction": null,
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Vollsperrung (außer Baustellenverkehr)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "N27",
+     "translated": true,
+     "works": "Instandhaltung: Grünpflege",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": {
+      "from": "Tadler",
+      "to": "Bockholtz (Goesdorf)"
+     },
+     "detour": [],
+     "direction": null,
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Road closed (except site traffic)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "N27",
+     "translated": true,
+     "works": "Maintenance: Planting",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": {
+      "from": "Tadler",
+      "to": "Bockholtz (Goesdorf)"
+     },
+     "detour": [],
+     "direction": null,
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Route barrée totalement (excepté chantier)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "N27",
+     "translated": false,
+     "works": "Entretien: Plantations",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2027-01-26T17:30",
+   "first_seen": "2026-12-31T14:15",
+   "geom": [
+    [
+     6.006715,
+     49.926462
+    ],
+    [
+     6.006555,
+     49.926394
+    ],
+    [
+     6.006437,
+     49.92633
+    ],
+    [
+     6.006346,
+     49.926271
+    ],
+    [
+     6.006305,
+     49.926236
+    ],
+    [
+     6.006222,
+     49.926167
+    ],
+    [
+     6.006075,
+     49.926018
+    ],
+    [
+     6.005934,
+     49.925872
+    ],
+    [
+     6.005826,
+     49.925759
+    ],
+    [
+     6.005443,
+     49.925345
+    ],
+    [
+     6.005237,
+     49.925064
+    ],
+    [
+     6.005146,
+     49.924902
+    ],
+    [
+     6.005054,
+     49.924755
+    ],
+    [
+     6.004936,
+     49.924629
+    ],
+    [
+     6.004826,
+     49.924531
+    ],
+    [
+     6.004671,
+     49.924431
+    ],
+    [
+     6.004517,
+     49.924324
+    ],
+    [
+     6.004333,
+     49.92417
+    ],
+    [
+     6.004175,
+     49.924007
+    ],
+    [
+     6.004012,
+     49.923853
+    ],
+    [
+     6.003885,
+     49.923696
+    ],
+    [
+     6.003738,
+     49.923479
+    ],
+    [
+     6.003568,
+     49.92327
+    ],
+    [
+     6.003346,
+     49.923059
+    ],
+    [
+     6.003109,
+     49.922849
+    ],
+    [
+     6.002855,
+     49.92264
+    ],
+    [
+     6.002473,
+     49.922335
+    ],
+    [
+     6.002273,
+     49.92217
+    ],
+    [
+     6.002109,
+     49.922
+    ],
+    [
+     6.00195,
+     49.921803
+    ],
+    [
+     6.001825,
+     49.921617
+    ],
+    [
+     6.001679,
+     49.921347
+    ],
+    [
+     6.001536,
+     49.921078
+    ],
+    [
+     6.001399,
+     49.92083
+    ],
+    [
+     6.001251,
+     49.920526
+    ],
+    [
+     6.001168,
+     49.9203
+    ],
+    [
+     6.001077,
+     49.920017
+    ],
+    [
+     6.001001,
+     49.919763
+    ],
+    [
+     6.000919,
+     49.919504
+    ],
+    [
+     6.000859,
+     49.919273
+    ],
+    [
+     6.000823,
+     49.919104
+    ],
+    [
+     6.000806,
+     49.918947
+    ],
+    [
+     6.000807,
+     49.91875
+    ],
+    [
+     6.000835,
+     49.918587
+    ],
+    [
+     6.000851,
+     49.918449
+    ],
+    [
+     6.000842,
+     49.918324
+    ],
+    [
+     6.000824,
+     49.918136
+    ],
+    [
+     6.000816,
+     49.917924
+    ],
+    [
+     6.000814,
+     49.917759
+    ],
+    [
+     6.000826,
+     49.917596
+    ],
+    [
+     6.000861,
+     49.917445
+    ],
+    [
+     6.00093,
+     49.917272
+    ],
+    [
+     6.001032,
+     49.917085
+    ],
+    [
+     6.0012,
+     49.916864
+    ],
+    [
+     6.001382,
+     49.916669
+    ],
+    [
+     6.001594,
+     49.916473
+    ],
+    [
+     6.001777,
+     49.916336
+    ],
+    [
+     6.001965,
+     49.916193
+    ],
+    [
+     6.002082,
+     49.91609
+    ],
+    [
+     6.002174,
+     49.915976
+    ],
+    [
+     6.002248,
+     49.915841
+    ],
+    [
+     6.002304,
+     49.915677
+    ],
+    [
+     6.002334,
+     49.915535
+    ],
+    [
+     6.002335,
+     49.91552
+    ]
+   ],
+   "id": "88394",
+   "junction": null,
+   "kind": "fixe",
+   "lanes": "[Route barrée totalement] Excepté chantier\nExcepté Bus de ligne et bus scolaire",
+   "lat": 49.921078,
+   "location_text": "N27\nentre Tadler\net Bockholtz (Goesdorf)",
+   "lon": 6.001536,
+   "name": "Déboisement N27",
+   "road": "N27",
+   "road_class": "N",
+   "road_number": "N27",
+   "start_at": "2027-01-20T08:00",
+   "works": "Entretien: Plantations"
+  },
+  {
+   "changed_at": "2026-12-31T14:15",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": {
+      "from": "Bockholtz (Goesdorf)",
+      "to": "Goebelsmühle"
+     },
+     "detour": [],
+     "direction": null,
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Vollsperrung (außer Baustellenverkehr)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "N27",
+     "translated": true,
+     "works": "Instandhaltung: Grünpflege",
+     "works_category": "Instandhaltung"
+    },
+    "en": {
+     "between": {
+      "from": "Bockholtz (Goesdorf)",
+      "to": "Goebelsmühle"
+     },
+     "detour": [],
+     "direction": null,
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Road closed (except site traffic)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "N27",
+     "translated": true,
+     "works": "Maintenance: Planting",
+     "works_category": "Maintenance"
+    },
+    "fr": {
+     "between": {
+      "from": "Bockholtz (Goesdorf)",
+      "to": "Goebelsmühle"
+     },
+     "detour": [],
+     "direction": null,
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Route barrée totalement (excepté chantier)",
+       "type": "road_closed",
+       "value": null
+      },
+      {
+       "text": "Excepté Bus de ligne et bus scolaire",
+       "type": "info",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "N27",
+     "translated": false,
+     "works": "Entretien: Plantations",
+     "works_category": "Entretien"
+    }
+   },
+   "end_at": "2027-02-09T17:30",
+   "first_seen": "2026-12-31T14:15",
+   "geom": [
+    [
+     6.006715,
+     49.926462
+    ],
+    [
+     6.006723,
+     49.926465
+    ],
+    [
+     6.006973,
+     49.926548
+    ],
+    [
+     6.007174,
+     49.926577
+    ],
+    [
+     6.007464,
+     49.926562
+    ],
+    [
+     6.0077,
+     49.926503
+    ],
+    [
+     6.008503,
+     49.926316
+    ],
+    [
+     6.009148,
+     49.92635
+    ],
+    [
+     6.010056,
+     49.926462
+    ],
+    [
+     6.010547,
+     49.926489
+    ],
+    [
+     6.011541,
+     49.926439
+    ],
+    [
+     6.01225,
+     49.926375
+    ],
+    [
+     6.012794,
+     49.926275
+    ],
+    [
+     6.013279,
+     49.926105
+    ],
+    [
+     6.013925,
+     49.925824
+    ],
+    [
+     6.014316,
+     49.925569
+    ],
+    [
+     6.014536,
+     49.92535
+    ],
+    [
+     6.015237,
+     49.924619
+    ],
+    [
+     6.015549,
+     49.924364
+    ],
+    [
+     6.016097,
+     49.924098
+    ],
+    [
+     6.017662,
+     49.923594
+    ],
+    [
+     6.019083,
+     49.923016
+    ],
+    [
+     6.019453,
+     49.92279
+    ],
+    [
+     6.019731,
+     49.92258
+    ],
+    [
+     6.019935,
+     49.922365
+    ],
+    [
+     6.020161,
+     49.922222
+    ],
+    [
+     6.021546,
+     49.921912
+    ],
+    [
+     6.022359,
+     49.921762
+    ],
+    [
+     6.023747,
+     49.921418
+    ],
+    [
+     6.024248,
+     49.921245
+    ],
+    [
+     6.024789,
+     49.920967
+    ],
+    [
+     6.025295,
+     49.920691
+    ],
+    [
+     6.025793,
+     49.920406
+    ],
+    [
+     6.026356,
+     49.920175
+    ],
+    [
+     6.027375,
+     49.919904
+    ],
+    [
+     6.028436,
+     49.919829
+    ],
+    [
+     6.029216,
+     49.91983
+    ],
+    [
+     6.030114,
+     49.919937
+    ],
+    [
+     6.030562,
+     49.920066
+    ],
+    [
+     6.030867,
+     49.920223
+    ],
+    [
+     6.030986,
+     49.920366
+    ],
+    [
+     6.030943,
+     49.920596
+    ],
+    [
+     6.030828,
+     49.920819
+    ],
+    [
+     6.030835,
+     49.920975
+    ],
+    [
+     6.030891,
+     49.920996
+    ],
+    [
+     6.031056,
+     49.921008
+    ],
+    [
+     6.031392,
+     49.92098
+    ],
+    [
+     6.031655,
+     49.921032
+    ],
+    [
+     6.032185,
+     49.921275
+    ],
+    [
+     6.032822,
+     49.921488
+    ],
+    [
+     6.033961,
+     49.921787
+    ],
+    [
+     6.034578,
+     49.9219
+    ],
+    [
+     6.035677,
+     49.921996
+    ],
+    [
+     6.036549,
+     49.922045
+    ],
+    [
+     6.03723,
+     49.922066
+    ],
+    [
+     6.037434,
+     49.92216
+    ],
+    [
+     6.037515,
+     49.922391
+    ],
+    [
+     6.037252,
+     49.923219
+    ],
+    [
+     6.037194,
+     49.923614
+    ],
+    [
+     6.037266,
+     49.924189
+    ],
+    [
+     6.037379,
+     49.924584
+    ],
+    [
+     6.037687,
+     49.925185
+    ],
+    [
+     6.037893,
+     49.925473
+    ],
+    [
+     6.038346,
+     49.925829
+    ],
+    [
+     6.038724,
+     49.926045
+    ],
+    [
+     6.03934,
+     49.926329
+    ],
+    [
+     6.039748,
+     49.926471
+    ],
+    [
+     6.040623,
+     49.926593
+    ],
+    [
+     6.04172,
+     49.926627
+    ],
+    [
+     6.042386,
+     49.926583
+    ],
+    [
+     6.04344,
+     49.92639
+    ],
+    [
+     6.044055,
+     49.926208
+    ],
+    [
+     6.044945,
+     49.92599
+    ],
+    [
+     6.045378,
+     49.925928
+    ],
+    [
+     6.046225,
+     49.925805
+    ],
+    [
+     6.046705,
+     49.925666
+    ],
+    [
+     6.047269,
+     49.925408
+    ],
+    [
+     6.04756,
+     49.92519
+    ],
+    [
+     6.048059,
+     49.924791
+    ],
+    [
+     6.048549,
+     49.924394
+    ]
+   ],
+   "id": "88395",
+   "junction": null,
+   "kind": "fixe",
+   "lanes": "[Route barrée totalement] Excepté chantier\nExcepté Bus de ligne et bus scolaire",
+   "lat": 49.920291,
+   "location_text": "N27\nentre Bockholtz (Goesdorf)\net Goebelsmühle",
+   "lon": 6.03094,
+   "name": "Déboisement N27",
+   "road": "N27",
+   "road_class": "N",
+   "road_number": "N27",
+   "start_at": "2027-01-27T08:00",
+   "works": "Entretien: Plantations"
   }
  ],
- "data_changed_at": "2026-12-31T12:30",
+ "data_changed_at": "2026-12-31T14:15",
  "schema_version": 1,
  "source": {
   "license": "CC0",
