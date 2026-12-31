@@ -31067,9 +31067,251 @@
    "road_number": "N5",
    "start_at": "2026-12-21T08:00",
    "works": "Construction: Voirie"
+  },
+  {
+   "changed_at": "2026-12-31T09:45",
+   "detour": "",
+   "display": {
+    "de": {
+     "between": {
+      "from": "Anschlussstelle Pétange",
+      "to": "Anschlussstelle S2-L (Sanem: Auffahrt Richtung Lankelz)"
+     },
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fest",
+     "lanes": [
+      {
+       "text": "Rechter Fahrstreifen gesperrt",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "A13",
+     "translated": true,
+     "works": "Erneuerung: Leitplanken",
+     "works_category": "Erneuerung"
+    },
+    "en": {
+     "between": {
+      "from": "Junction Pétange",
+      "to": "Junction S2-L (Sanem: entry towards Lankelz)"
+     },
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fixed",
+     "lanes": [
+      {
+       "text": "Right lane closed",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "A13",
+     "translated": true,
+     "works": "Repair: Crash barriers",
+     "works_category": "Repair"
+    },
+    "fr": {
+     "between": {
+      "from": "Bretelle Pétange",
+      "to": "Bretelle S2-L (Sanem: entrée vers Lankelz)"
+     },
+     "detour": [],
+     "direction": "Schengen",
+     "kind": "fixe",
+     "lanes": [
+      {
+       "text": "Voie lente fermée",
+       "type": "closed",
+       "value": null
+      }
+     ],
+     "location": [],
+     "road": "A13",
+     "translated": false,
+     "works": "Réfection: Glissières",
+     "works_category": "Réfection"
+    }
+   },
+   "end_at": "2026-12-31T12:00",
+   "first_seen": "2026-12-31T09:45",
+   "geom": [
+    [
+     5.917444,
+     49.544901
+    ],
+    [
+     5.917478,
+     49.544869
+    ],
+    [
+     5.917514,
+     49.544835
+    ],
+    [
+     5.917551,
+     49.544798
+    ],
+    [
+     5.917589,
+     49.54476
+    ],
+    [
+     5.917627,
+     49.544722
+    ],
+    [
+     5.917664,
+     49.544685
+    ],
+    [
+     5.917702,
+     49.544647
+    ],
+    [
+     5.91774,
+     49.54461
+    ],
+    [
+     5.917775,
+     49.544573
+    ],
+    [
+     5.917811,
+     49.544536
+    ],
+    [
+     5.917847,
+     49.544499
+    ],
+    [
+     5.917882,
+     49.544463
+    ],
+    [
+     5.917918,
+     49.544426
+    ],
+    [
+     5.917954,
+     49.544389
+    ],
+    [
+     5.917986,
+     49.544354
+    ],
+    [
+     5.918018,
+     49.544318
+    ],
+    [
+     5.918051,
+     49.544283
+    ],
+    [
+     5.918083,
+     49.544248
+    ],
+    [
+     5.918115,
+     49.544212
+    ],
+    [
+     5.918148,
+     49.544177
+    ],
+    [
+     5.91818,
+     49.544141
+    ],
+    [
+     5.918213,
+     49.544106
+    ],
+    [
+     5.918245,
+     49.54407
+    ],
+    [
+     5.918277,
+     49.544035
+    ],
+    [
+     5.918304,
+     49.544004
+    ],
+    [
+     5.918384,
+     49.543914
+    ],
+    [
+     5.918471,
+     49.543816
+    ],
+    [
+     5.918499,
+     49.543783
+    ],
+    [
+     5.918531,
+     49.543747
+    ],
+    [
+     5.918563,
+     49.543711
+    ],
+    [
+     5.918594,
+     49.543674
+    ],
+    [
+     5.918626,
+     49.543637
+    ],
+    [
+     5.918658,
+     49.543599
+    ],
+    [
+     5.918689,
+     49.543562
+    ],
+    [
+     5.918721,
+     49.543524
+    ],
+    [
+     5.918753,
+     49.543487
+    ],
+    [
+     5.918774,
+     49.543461
+    ]
+   ],
+   "id": "88389",
+   "junction": {
+    "distance_km": 0.01,
+    "exit": "2",
+    "name": "Sanem"
+   },
+   "kind": "fixe",
+   "lanes": "Voie lente [fermée]",
+   "lat": 49.544212,
+   "location_text": "A13 direction Schengen\nentre bretelle Pétange\net bretelle S2-L (Sanem: entrée vers Lankelz)",
+   "lon": 5.918115,
+   "name": "réparation glissières",
+   "road": "A13 direction Schengen",
+   "road_class": "A",
+   "road_number": "A13",
+   "start_at": "2026-12-31T09:00",
+   "works": "Réfection: Glissières"
   }
  ],
- "data_changed_at": "2026-12-31T01:45",
+ "data_changed_at": "2026-12-31T09:45",
  "schema_version": 1,
  "source": {
   "license": "CC0",
